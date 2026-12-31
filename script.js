@@ -86,6 +86,16 @@ const products = [
     description: "Free model asset."
   },
 
+            // ⭐ NEW PRODUCT ADDED ⭐
+  {
+    id: "Object/Brickwood Project/Webs",
+    name: "WEB GEOMETRY NODES",
+    price: 7.00,
+    thumbnail: "assets/thumbnails/MAKE THIS. (1).png",
+    payhipLink: "https://payhip.com/b/nZ8xG",
+    description: "Spider-Man Webs for projects."
+  },
+
 ];
 
 // --- RENDER PRODUCTS ---
